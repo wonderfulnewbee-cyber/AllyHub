@@ -1,0 +1,11 @@
+/bin/
+/obj/
+/ui-results/
+*.exe
+*.pdb
+*.zip
+*.log
+profile.dat
+profile.dat.*
+Ally-Windows-Inventory-*.txt
+/.vs/

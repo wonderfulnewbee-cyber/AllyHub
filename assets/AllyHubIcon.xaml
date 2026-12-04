@@ -1,0 +1,25 @@
+<Grid xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+      Width="256" Height="256">
+  <Border Margin="2" CornerRadius="62" BorderThickness="1.6">
+    <Border.Background>
+      <LinearGradientBrush StartPoint="0.27,0" EndPoint="0.74,1">
+        <GradientStop Color="#303742" Offset="0.02"/>
+        <GradientStop Color="#171A22" Offset="0.49"/>
+        <GradientStop Color="#121319" Offset="0.9"/>
+      </LinearGradientBrush>
+    </Border.Background>
+    <Border.BorderBrush>
+      <LinearGradientBrush StartPoint="0,0" EndPoint="0.1,1">
+        <GradientStop Color="#626C78" Offset="0"/>
+        <GradientStop Color="#454D58" Offset="0.5"/>
+        <GradientStop Color="#3C434D" Offset="1"/>
+      </LinearGradientBrush>
+    </Border.BorderBrush>
+  </Border>
+  <Viewbox Width="168" Height="122" Stretch="Fill">
+    <Canvas Width="48" Height="30">
+      <Path Fill="#EF5E63" Data="M0,30 L14,13 22,22 17,28 14,24 9,30 Z M17,10 L25,1 33,11 26,19 Z"/>
+      <Path Fill="#FFF5F6" Data="M20,30 L34,14 48,30 38,30 34,25 30,30 Z"/>
+    </Canvas>
+  </Viewbox>
+</Grid>
